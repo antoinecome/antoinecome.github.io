@@ -10,134 +10,97 @@
 <meta property="og:image" content="https://antoinecome.github.io/images/partage.jpg">
 <meta property="og:url" content="https://antoinecome.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Franklin:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--marine:#1a2a50;--nuit:#121e3c;--or:#d9b76a;--or2:#8a6618;--trait:#d5d9e3;--gris:#4a5570}
+:root{color-scheme:light;--marine:#1a2a50;--or:#9a7420;--trait:#d9dce4;--gris:#505a70}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:#fff;color:var(--marine);font:17px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Libre Caslon Display","Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
-h2{font-size:clamp(34px,4.4vw,50px)}
-p{margin:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:#fff;color:#1d2538;font:17px/1.6 "Libre Franklin",Arial,sans-serif}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;color:var(--marine);line-height:1.25;margin:0}
+h1{font-size:38px}h2{font-size:28px;margin-bottom:26px}h3{font-size:21px}
+p{margin:0 0 12px}
 img{display:block;max-width:100%;height:auto}
-a{color:inherit;text-underline-offset:4px}
-a:focus-visible{outline:2px solid var(--or);outline-offset:4px}
-.in{width:min(1160px,100% - 40px);margin-inline:auto}
-nav{position:sticky;top:0;z-index:5;background:var(--marine);color:#fff;border-bottom:1px solid #d9b76a55}
-nav .in{display:flex;gap:4px 26px;align-items:center;min-height:56px}
-nav a{text-decoration:none;font-size:15px;padding:12px 0}
-nav a:first-child{font:400 21px "Libre Caslon Display",Georgia,serif;margin-right:auto}
-nav a:hover{color:var(--or)}
-header{background:var(--marine);color:#fff;padding-top:clamp(40px,6vw,84px)}
-header h1{font-size:clamp(46px,8vw,92px);color:var(--or)}
-header .txt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:end}
-header p{font-size:19px;line-height:1.5;max-width:33em}
-header p+p{margin-top:10px}
-.ban{margin-top:clamp(8px,2vw,24px);height:clamp(230px,24.7vw,520px);background:url(images/banniere.webp) 50% 100%/cover;-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}
-section{padding-block:clamp(52px,7vw,96px)}
-.proj{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(22px,4vw,60px);align-items:center;padding-block:clamp(34px,4.5vw,60px);border-top:1px solid var(--trait)}
-#projets h2{margin-bottom:clamp(24px,3vw,40px)}
-.proj:last-child{padding-bottom:0}
-.proj:nth-of-type(even)>:first-child{order:2}.proj:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
-.proj h3{font-size:clamp(27px,2.8vw,35px);margin:6px 0 14px}
-.meta,.outils{font-size:15px;color:var(--gris)}
-.outils{margin-top:14px}
-.vue{display:block;border:1px solid var(--trait);background:#fff;padding:10px}
-.vue:hover{border-color:var(--or2)}
-.docs{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--trait)}
-.docs a{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--trait);text-decoration:none;font-weight:600}
-.docs a:hover{color:var(--or2);border-color:var(--or2)}
-.docs span{font-weight:400;font-size:15px;color:var(--gris)}
-.chif{background:var(--marine);color:#fff;padding:clamp(22px,3vw,40px);margin:0;display:grid;gap:18px}
-.chif div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;align-items:baseline}
-.chif div+div{border-top:1px solid #d9b76a55;padding-top:18px}
-.chif dt{font:400 clamp(32px,4vw,50px)/1 "Libre Caslon Display",Georgia,serif;color:var(--or);white-space:nowrap}
-.chif dd{margin:0}
-#parcours{background:var(--marine);color:#fff}
-#parcours h2{color:var(--or)}
-#parcours .intro{max-width:44em;margin:18px 0 clamp(30px,4vw,50px)}
-.lieux{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
-.lieux img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.lieux h3{font-size:28px;color:var(--or);margin:18px 0 8px}
-.lieux p+p{margin-top:10px}
-.an{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:8px 40px;padding-block:28px;border-top:1px solid var(--trait)}
-#formation h2{margin-bottom:32px}
-.when{font:400 25px/1.2 "Libre Caslon Display",Georgia,serif;color:var(--or2)}
-.an h3{font-size:25px}
-.ecole{color:var(--gris);margin:4px 0 12px}
-.prof{margin-top:12px;font-style:italic}
-#contact{background:var(--nuit);color:#fff}
-#contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px}
-#contact h2{color:var(--or);margin-bottom:14px}
-#contact .docs,#contact .docs a{border-color:#d9b76a55}#contact .docs{margin:0}
-#contact .docs span{color:#c5cce0}#contact .docs a:hover{color:var(--or)}
-footer{background:var(--nuit);color:#c5cce0;font-size:14px;padding:0 0 28px}
-@media(max-width:760px){
-nav .in{flex-wrap:wrap;gap:0 20px;padding-block:6px}nav a{padding:8px 0}nav a:first-child{width:100%}html{scroll-padding-top:100px}
-header .txt,.proj,.lieux,#contact .in,.an{grid-template-columns:minmax(0,1fr)}
-.proj:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.proj:nth-of-type(even)>:first-child{order:0}.ban{background-position:80% 100%}.vue{padding:4px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--marine);text-decoration-color:#c9a550;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--or)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.in{width:min(980px,100% - 40px);margin-inline:auto}
+.ban{height:clamp(110px,18vw,300px);background:#1a2a50 url(images/banniere.webp) 50% 30%/cover}
+header .in{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 36px}
+header img{width:190px;margin-top:-64px;border:5px solid #fff}
+header .txt{padding-top:26px}
+header .txt p{font-size:19px;line-height:1.5;max-width:34em;margin:10px 0 0}
+.liens{display:flex;flex-wrap:wrap;gap:0 24px;list-style:none;padding:0;margin:14px 0 0}
+.liens a{display:inline-block;padding:7px 0}
+nav{margin-top:34px;border-block:1px solid var(--trait)}
+nav a{display:inline-block;padding:11px 0;margin-right:26px;text-decoration:none}
+section{padding-top:56px}
+.meta{font-size:15px;color:var(--gris);margin:4px 0 14px}
+.grand .vue{display:block;border:1px solid var(--trait);margin:0 0 20px}
+.grand img{width:100%}
+.grand .cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px 48px;margin-top:4px}
+.fic{list-style:none;margin:0;padding:0}
+.fic a{display:inline-block;padding:5px 0}
+.fic small{font-size:14px;color:var(--gris)}
+.lig{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:14px 48px;padding:32px 0;border-top:1px solid var(--trait)}
+.grand+.lig{margin-top:40px}
+.lig .vue{align-self:start;margin-top:6px;border:1px solid var(--trait)}
+.lig .fic{display:flex;flex-wrap:wrap;gap:0 24px}
+.rang{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 32px;padding:20px 0;border-top:1px solid var(--trait)}
+.rang p:last-child{margin-bottom:0}
+.rang .q{color:var(--gris)}
+summary{cursor:pointer;color:var(--marine);padding:6px 0;width:max-content;max-width:100%}
+summary:hover{color:var(--or)}
+details p{color:var(--gris);font-size:16px}
+footer{margin-top:64px;background:var(--marine);color:#fff;padding:30px 0}
+footer .in{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:baseline}
+footer p{margin:0 auto 0 0}
+footer a{color:#fff;padding:8px 0}footer a:hover{color:#e6c67f}
+@media(max-width:700px){
+h1{font-size:32px}
+header .in{grid-template-columns:minmax(0,1fr)}header img{width:128px;margin-top:-56px}header .txt{padding-top:16px}header .txt p{font-size:18px}
+nav a{margin-right:13px;font-size:16px}nav a:last-child{margin:0}
+.grand .cols,.lig,.rang{grid-template-columns:minmax(0,1fr)}
+.lig .vue{order:-1}
+}
 </style>
 </head>
 <body>
-<nav><div class="in"><a href="#haut">Antoine Côme</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#formation">Formation</a><a href="#contact">Contact</a></div></nav>
-<header id="haut">
-  <div class="in txt">
-    <h1>Antoine Côme</h1>
-    <div><p>Étudiant en M2 Finance, Gestion des Risques et des Actifs, à l'Université Paris-Saclay.</p><p>Je recherche un stage de fin d'études en gestion d'actifs à partir de mars 2027.</p></div>
-  </div>
-  <div class="ban" role="img" aria-label="Gravure dorée sur fond marine : tours de Hong Kong, jonque, montagne et casino de Monaco"></div>
+<header>
+<div class="ban"></div>
+<div class="in">
+<img src="images/antoine-come.webp" width="480" height="600" alt="Antoine Côme">
+<div class="txt"><h1>Antoine Côme</h1>
+<p>Je suis en M2 Finance, Gestion des Risques et des Actifs, à l'Université Paris-Saclay. Je cherche un stage de fin d'études en gestion d'actifs à partir de mars 2027.</p>
+<ul class="liens"><li><a href="https://www.linkedin.com/in/antoine-come-14728a255" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="fichiers/cv-antoine-come-fr.pdf" target="_blank" rel="noopener">CV en français</a></li><li><a href="fichiers/cv-antoine-come-en.pdf" target="_blank" rel="noopener">CV en anglais</a></li></ul></div>
+</div>
 </header>
-<section id="projets"><div class="in"><h2>Projets</h2>
-  <article class="proj">
-    <a class="vue" href="images/cameco-synthese.jpg" target="_blank" rel="noopener"><img src="images/cameco-synthese.jpg" width="1600" height="900" alt="Page de synthèse de la note Cameco : cours, objectifs de valorisation et chiffres clés 2023 à 2025" loading="lazy"></a>
-    <div><p class="meta">Analyse financière, 2026. En binôme, Master 2 Dual Degree in Finance, specialisation Wealth Management</p><h3>Note de broker Cameco</h3><p>Note d'analyse complète sur Cameco, deuxième producteur mondial d'uranium : diagnostic stratégique (PESTEL, Porter, VRIO, SWOT), analyse extra-financière avec matrice de matérialité ESG, diagnostic financier (ROCE, DuPont, BFR, gearing) et valorisation par DCF et multiples de comparables.</p><p class="outils">Excel, PowerPoint</p><ul class="docs"><li><a href="fichiers/cameco-note-broker.pdf" target="_blank" rel="noopener">La note de broker<span>PDF</span></a></li><li><a href="fichiers/cameco-presentation.pdf" target="_blank" rel="noopener">Présentation<span>PDF</span></a></li><li><a href="fichiers/cameco-valorisation.xlsx" target="_blank" rel="noopener">Modèle de valorisation<span>Excel</span></a></li><li><a href="fichiers/cameco-diagnostic-financier.xlsx" target="_blank" rel="noopener">Diagnostic financier<span>Excel</span></a></li></ul></div>
-  </article>
-  <article class="proj">
-    <a class="vue" href="images/etf-msci-base100.jpg" target="_blank" rel="noopener"><img src="images/etf-msci-base100.jpg" width="1620" height="1180" alt="Évolution comparée des ETF MSCI World, France et Indonésie en base 100, de 2018 à 2025" loading="lazy"></a>
-    <div><p class="meta">Économétrie, 2025. Groupe de 3, M1 Finance</p><h3>Volatilité et corrélations d'ETF MSCI</h3><p>Analyse dynamique des ETF MSCI World, France et Indonésie : statistiques des rendements, tests de stationnarité (ADF), modèles GARCH(1,1) et BEKK pour les variances et corrélations conditionnelles, VAR et causalité de Granger, puis recommandation d'allocation pour un investisseur PEA.</p><p class="outils">GARCH, BEKK, VAR, Granger, ADF</p><ul class="docs"><li><a href="fichiers/etf-msci-series-temporelles.pdf" target="_blank" rel="noopener">Le dossier<span>PDF</span></a></li></ul></div>
-  </article>
-  <article class="proj">
-    <a class="vue" href="images/pib-education-scatter.jpg" target="_blank" rel="noopener"><img src="images/pib-education-scatter.jpg" width="1600" height="800" alt="Nuage de points du niveau d'éducation selon le PIB des pays de l'UE, avec ajustement quadratique" loading="lazy"></a>
-    <div><p class="meta">Data, 2024. Projet individuel, M1 Finance</p><h3>PIB et niveau d'éducation dans l'UE</h3><p>Construction d'un panel Eurostat (pays de l'UE, par année) pour étudier le lien entre PIB et niveau d'éducation : nettoyage et fusion des données, statistiques descriptives, graphiques d'évolution et régressions, avec tableaux exportés en LaTeX.</p><p class="outils">R, Eurostat, LaTeX</p><ul class="docs"><li><a href="fichiers/pib-education-ue.pdf" target="_blank" rel="noopener">Le rapport<span>PDF</span></a></li><li><a href="https://github.com/antoinecome/antoinecome.github.io/blob/main/fichiers/pib-education-ue.R" target="_blank" rel="noopener">Le script<span>R</span></a></li></ul></div>
-  </article>
-  <article class="proj">
-    <dl class="chif"><div><dt>385&nbsp;697</dt><dd>minutes de cotation étudiées</dd></div><div><dt>408</dt><dd>flashs géopolitiques</dd></div><div><dt>8</dt><dd>réunions de la Fed</dd></div></dl>
-    <div><p class="meta">Macro et marchés, 2026. M2 GRA, projet en cours</p><h3>Devises asiatiques : géopolitique ou Fed&nbsp;?</h3><p>Le marché des changes paie-t-il une prime de risque géopolitique&nbsp;? Étude d'événements minute par minute sur le dollar taïwanais, le yen, le yuan et le dollar de Hong Kong. Résultat : les news géopolitiques sont déjà dans les prix, alors que les surprises de la Fed font bouger les devises jusqu'à 9 fois plus que d'habitude.</p><p class="outils">Python, LSEG Workspace, Newey-West</p><p class="outils">Documents disponibles à la fin du projet.</p></div>
-  </article>
-</div></section>
-<section id="parcours"><div class="in">
-  <h2>Parcours</h2>
-  <p class="intro">Après un M1 Finance à Aix-Marseille et un Master 2 Dual Degree in Finance, specialisation Wealth Management, avec la Hong Kong Metropolitan University, je suis en M2 à l'Université Paris-Saclay. Je travaille sur l'analyse financière, l'économétrie des marchés et la modélisation en Python, R et Excel.</p>
-  <div class="lieux">
-    <div><img src="images/aix.webp" width="640" height="427" alt="" loading="lazy"><h3>Aix-en-Provence</h3><p>Licence Économie et Gestion, puis M1 Finance à Aix-Marseille Université (AMSE), de 2021 à 2025.</p></div>
-    <div><img src="images/hongkong.webp" width="700" height="460" alt="" loading="lazy"><h3>Hong Kong</h3><p>Master 2 Dual Degree in Finance, specialisation Wealth Management, en 2025 – 2026, entre Aix-Marseille Université et la Hong Kong Metropolitan University.</p></div>
-    <div><img src="images/monaco.webp" width="980" height="644" alt="" loading="lazy"><h3>Monaco et Nice</h3><p>Assistant contrôleur de gestion chez Fayat Monaco, chaque été de 2021 à 2025.</p><p>Stage de 6 mois à la Société Générale à Nice, chargé de marchés patrimoniaux, en 2025.</p></div>
-  </div>
-</div></section>
-<section id="formation"><div class="in"><h2>Formation</h2>
-    <div class="an">
-      <div class="when">2026 – 2027</div>
-      <div><h3>M2 Finance, Gestion des Risques et des Actifs (GRA)</h3><p class="ecole">Université Paris-Saclay</p><p>Financial Risk Management, Financial econometrics (séries temporelles), Gestion d'actifs (ateliers actions, obligations, alternatifs, allocation), Statistics and Machine Learning in Python, Python, Macroéconomie (projet).</p>
-      <p class="prof">Cours de Thierry Roncalli (Financial Risk Management), responsable de la recherche quantitative chez Amundi et professeur à l'Université d'Évry, auteur du Handbook of Financial Risk Management (CRC Press, 2020), une référence du domaine.</p></div>
-    </div>
-    <div class="an">
-      <div class="when">2025 – 2026</div>
-      <div><h3>Master 2 Dual Degree in Finance, specialisation Wealth Management</h3><p class="ecole">Aix-Marseille Université / Hong Kong Metropolitan University</p><p>Fiscalité nationale, Fiscalité internationale, Droit notarial et patrimonial, Immobilier, Sociétés civiles, Actifs financiers experts, Produits de diversification, Allocation et sélection de fonds, Analyse financière et extra-financière, Gestion éthique et responsable, Déontologie et réglementation, Investment and Portfolio Analysis (HKMU), Financial Planning (HKMU), Tax, Estates and Trust Planning (HKMU), Digital Economy (HKMU), Projet Fayat (HKMU).</p></div>
-    </div>
-    <div class="an">
-      <div class="when">2024 – 2025</div>
-      <div><h3>M1 Finance</h3><p class="ecole">Aix-Marseille Université · AMSE, co-fondé par Centrale Méditerranée</p><p>Séries temporelles, Économétrie, Introduction à la programmation pour l'analyse de données, Mathématiques appliquées, Micro et macroéconomie, Marchés des capitaux, Banking &amp; regulations, Corporate finance, Advanced corporate finance, Diagnostic financier, Évaluation d'entreprise, Gestion de portefeuille, Introduction aux dérivés, Finance durable, Excel avancé (VBA), Fiscalité des entreprises, Introduction to wealth management, Risque et décisions, Politiques macroéconomiques, Initiation à la recherche.</p></div>
-    </div>
-    <div class="an">
-      <div class="when">2021 – 2024</div>
-      <div><h3>Licence Économie et Gestion, parcours Économie et Management des Firmes et des Organisations</h3><p class="ecole">Aix-Marseille Université</p><p>Micro et macroéconomie, Statistiques et probabilités, Comptabilité et contrôle de gestion, Monnaie, banque et finance, Finance d'entreprise, Fonctionnement des marchés financiers, Analyse quantitative des marchés, Organisation industrielle, Diagnostic stratégique, Droit des obligations.</p></div>
-    </div>
-</div></section>
-<section id="contact"><div class="in">
-  <div><h2>Contact</h2><p>Le plus simple est de m'écrire sur LinkedIn.</p></div>
-  <ul class="docs"><li><a href="https://www.linkedin.com/in/antoine-come-14728a255" target="_blank" rel="noopener">LinkedIn<span>Profil</span></a></li><li><a href="fichiers/cv-antoine-come-fr.pdf" target="_blank" rel="noopener">CV français<span>PDF</span></a></li><li><a href="fichiers/cv-antoine-come-en.pdf" target="_blank" rel="noopener">CV anglais<span>PDF</span></a></li><li><a href="https://github.com/antoinecome" target="_blank" rel="noopener">GitHub<span>Code</span></a></li></ul>
-</div></section>
-<footer><div class="in">© 2026 Antoine Côme</div></footer>
+<nav class="in"><a href="#projets">Projets</a><a href="#experience">Expérience</a><a href="#formation">Formation</a><a href="#contact">Contact</a></nav>
+<main class="in">
+<section id="projets"><h2>Projets</h2>
+<article class="grand">
+<a class="vue" href="images/cameco-synthese.jpg" target="_blank" rel="noopener"><img src="images/cameco-synthese.jpg" width="1600" height="900" alt="Page de synthèse de notre présentation sur Cameco : cours, valorisations et chiffres clés de 2023 à 2025"></a>
+<h3>L'action Cameco vaut-elle son prix&nbsp;?</h3>
+<p class="meta">Note de broker en binôme, 2026. Master 2 Dual Degree in Finance, specialisation Wealth Management</p>
+<div class="cols"><div>
+<p>Cameco est le deuxième producteur mondial d'uranium. À deux, nous avons étudié sa stratégie, ses engagements ESG et ses comptes de 2023 à 2025, puis nous avons calculé ce que vaut l'action.</p>
+<p>Notre DCF donne 64,89&nbsp;CA$ et les comparables 82&nbsp;CA$, alors que le titre cotait 166,94&nbsp;CA$. L'entreprise est solide, mais le marché paie déjà la relance du nucléaire. Nous conseillons d'attendre un meilleur point d'entrée.</p>
+</div><ul class="fic"><li><a href="fichiers/cameco-note-broker.pdf" target="_blank" rel="noopener">La note complète</a> <small>PDF, 37 pages</small></li><li><a href="fichiers/cameco-presentation.pdf" target="_blank" rel="noopener">La présentation</a> <small>PDF</small></li><li><a href="fichiers/cameco-valorisation.xlsx" target="_blank" rel="noopener">Le modèle de valorisation</a> <small>Excel</small></li><li><a href="fichiers/cameco-diagnostic-financier.xlsx" target="_blank" rel="noopener">Le diagnostic financier</a> <small>Excel</small></li></ul></div>
+</article>
+<article class="lig"><div><h3>Quels ETF MSCI mettre dans un PEA&nbsp;?</h3><p class="meta">Dossier d'économétrie à trois, 2025. M1 Finance</p><p>Nous avons comparé trois ETF, Monde, France et Indonésie, de 2018 à 2025. Nous avons modélisé leur volatilité (GARCH, BEKK), puis testé si l'un aide à prévoir les autres (VAR, causalité de Granger).</p><p>Le MSCI World arrive en tête avec 10,4&nbsp;% par an, devant la France à 6,5&nbsp;%. Nous avons écarté l'Indonésie, la plus volatile des trois et la seule à perdre de l'argent sur la période.</p><ul class="fic"><li><a href="fichiers/etf-msci-series-temporelles.pdf" target="_blank" rel="noopener">Le dossier</a> <small>PDF</small></li></ul></div><a class="vue" href="images/etf-msci-base100.jpg" target="_blank" rel="noopener"><img src="images/etf-msci-base100.jpg" width="1620" height="1180" alt="Évolution des ETF MSCI World, France et Indonésie en base 100, de 2018 à 2025"></a></article>
+<article class="lig"><div><h3>Un pays au PIB plus élevé est-il plus éduqué&nbsp;?</h3><p class="meta">Projet individuel sous R, 2024. M1 Finance</p><p>J'ai assemblé les données Eurostat des pays de l'UE de 2014 à 2023, puis j'ai testé le lien entre PIB et niveau d'éducation.</p><p>D'un pays à l'autre, il est presque nul : le PIB n'explique que 2&nbsp;% des écarts. Mais quand on suit chaque pays dans le temps, les deux progressent ensemble.</p><ul class="fic"><li><a href="fichiers/pib-education-ue.pdf" target="_blank" rel="noopener">Le rapport</a> <small>PDF, en anglais</small></li><li><a href="https://github.com/antoinecome/antoinecome.github.io/blob/main/fichiers/pib-education-ue.R" target="_blank" rel="noopener">Mon script</a> <small>R</small></li></ul></div><a class="vue" href="images/pib-education-scatter.jpg" target="_blank" rel="noopener"><img src="images/pib-education-scatter.jpg" width="1600" height="800" alt="Nuage de points du niveau d'éducation selon le PIB des pays de l'UE"></a></article>
+<article class="lig"><div><h3>Qu'est-ce qui fait bouger les devises asiatiques&nbsp;?</h3><p class="meta">Projet de macroéconomie sous Python, en cours. M2 GRA</p><p>La géopolitique ou la Fed&nbsp;? L'étude suit minute par minute le dollar taïwanais, le yen, le yuan et le dollar de Hong Kong, autour de 408 flashs géopolitiques et de 8 réunions de la Fed.</p><p>Pour l'instant, les news géopolitiques semblent déjà dans les prix, alors que les surprises de la Fed font bouger ces devises jusqu'à 9 fois plus que d'habitude. Les documents seront en ligne à la fin du projet.</p></div></article>
+</section>
+<section id="experience"><h2>Expérience</h2>
+<div class="rang"><div class="q">Août 2025 – janvier 2026</div><div><h3>Société Générale, Nice</h3><p class="meta">Stage chargé de marchés patrimoniaux, 6 mois</p><p>Suivi d'un portefeuille de clients avec un banquier patrimonial, diagnostics patrimoniaux et contribution aux stratégies d'allocation d'actifs.</p></div></div>
+<div class="rang"><div class="q">Chaque été, 2021 – 2025</div><div><h3>Fayat Monaco</h3><p class="meta">Assistant contrôleur de gestion</p><p>Comptabilité clients et fournisseurs, tableaux de bord Excel pour le suivi de l'activité.</p></div></div>
+</section>
+<section id="formation"><h2>Formation</h2>
+<div class="rang"><div class="q">2026 – 2027</div><div><h3>M2 Finance, Gestion des Risques et des Actifs (GRA)</h3><p class="meta">Université Paris-Saclay</p><p>Gestion d'actifs (actions, obligations, alternatifs, allocation), Financial Risk Management, Financial econometrics, Statistics and Machine Learning in Python.</p><p>Le cours de Financial Risk Management est donné par Thierry Roncalli, responsable de la recherche quantitative chez Amundi et professeur à l'Université d'Évry.</p><details><summary>Les autres matières</summary><p>Python, Macroéconomie (projet).</p></details></div></div>
+<div class="rang"><div class="q">2025 – 2026</div><div><h3>Master 2 Dual Degree in Finance, specialisation Wealth Management</h3><p class="meta">Aix-Marseille Université et Hong Kong Metropolitan University (HKMU)</p><p>Allocation et sélection de fonds, Investment and Portfolio Analysis (HKMU), Actifs financiers experts, Produits de diversification, Analyse financière et extra-financière.</p><details><summary>Les autres matières</summary><p>Fiscalité nationale, Fiscalité internationale, Droit notarial et patrimonial, Immobilier, Sociétés civiles, Gestion éthique et responsable, Déontologie et réglementation, Financial Planning (HKMU), Tax, Estates and Trust Planning (HKMU), Digital Economy (HKMU), Projet Fayat (HKMU).</p></details></div></div>
+<div class="rang"><div class="q">2024 – 2025</div><div><h3>M1 Finance</h3><p class="meta">Aix-Marseille Université, AMSE, co-fondé par Centrale Méditerranée</p><p>Gestion de portefeuille, Séries temporelles, Évaluation d'entreprise, Marchés des capitaux, Introduction aux dérivés.</p><details><summary>Les autres matières</summary><p>Économétrie, Introduction à la programmation pour l'analyse de données, Mathématiques appliquées, Micro et macroéconomie, Banking &amp; regulations, Corporate finance, Advanced corporate finance, Diagnostic financier, Finance durable, Excel avancé (VBA), Fiscalité des entreprises, Introduction to wealth management, Risque et décisions, Politiques macroéconomiques, Initiation à la recherche.</p></details></div></div>
+<div class="rang"><div class="q">2021 – 2024</div><div><h3>Licence Économie et Gestion</h3><p class="meta">Aix-Marseille Université, parcours Économie et Management des Firmes et des Organisations</p><p>Fonctionnement des marchés financiers, Analyse quantitative des marchés, Finance d'entreprise, Statistiques et probabilités.</p><details><summary>Les autres matières</summary><p>Micro et macroéconomie, Comptabilité et contrôle de gestion, Monnaie, banque et finance, Organisation industrielle, Diagnostic stratégique, Droit des obligations.</p></details></div></div>
+</section>
+</main>
+<footer id="contact"><div class="in"><p>Le plus simple est de m'écrire sur LinkedIn.</p><a href="https://www.linkedin.com/in/antoine-come-14728a255" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/antoinecome" target="_blank" rel="noopener">GitHub</a></div></footer>
 </body>
 </html>
