@@ -10,6 +10,8 @@
 <meta property="og:description" content="Analyse financière, économétrie et macroéconomie : mes travaux de master.">
 <meta property="og:image" content="https://antoinecome.github.io/images/partage.jpg">
 <meta property="og:url" content="https://antoinecome.github.io/">
+<link rel="alternate" hreflang="fr" href="https://antoinecome.github.io/">
+<link rel="alternate" hreflang="en" href="https://antoinecome.github.io/en/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -25,8 +27,9 @@ a{color:#fff;text-decoration-color:#c9a550;text-underline-offset:4px;text-decora
 a:hover{color:var(--or)}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--or);outline-offset:3px}
 .in{width:min(980px,100% - 40px);margin-inline:auto}
+.lang{display:flex;justify-content:flex-end;gap:20px;font-size:15px}.lang a,.lang span{padding:9px 0}.lang span{color:var(--or)}
 .ban{height:clamp(110px,18vw,300px);background:#1a2a50 url(images/banniere.webp) 50% 30%/cover}
-header .in{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 36px}
+header .id{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 36px}
 header img{width:190px;margin-top:-64px;border:5px solid var(--fond)}
 header .txt{padding-top:26px}
 header .txt p{font-size:19px;line-height:1.5;max-width:34em;margin:10px 0 0}
@@ -58,7 +61,7 @@ footer p{margin:0 auto 0 0}
 footer a{padding:8px 0}
 @media(max-width:700px){
 h1{font-size:32px}
-header .in{grid-template-columns:minmax(0,1fr)}header img{width:128px;margin-top:-56px}header .txt{padding-top:16px}header .txt p{font-size:18px}
+header .id{grid-template-columns:minmax(0,1fr)}header img{width:128px;margin-top:-56px}header .txt{padding-top:16px}header .txt p{font-size:18px}
 nav a{margin-right:13px;font-size:16px}nav a:last-child{margin:0}
 .grand .cols,.lig,.rang{grid-template-columns:minmax(0,1fr)}
 .lig .vue{order:-1}
@@ -67,8 +70,9 @@ nav a{margin-right:13px;font-size:16px}nav a:last-child{margin:0}
 </head>
 <body>
 <header>
+<div class="in lang"><span lang="fr" aria-current="true">Français</span><a href="en/" lang="en" hreflang="en">English</a></div>
 <div class="ban"></div>
-<div class="in">
+<div class="in id">
 <img src="images/antoine-come.webp" width="480" height="600" alt="Antoine Côme">
 <div class="txt"><h1>Antoine Côme</h1>
 <p>Je suis en M2 Finance, Gestion des Risques et des Actifs, à l'Université Paris-Saclay. Je cherche un stage de fin d'études en gestion d'actifs à partir de mars 2027.</p>
