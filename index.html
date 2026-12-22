@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antoine Come, projets</title>
+<meta name="description" content="Portfolio d'Antoine Côme, étudiant en M2 Finance, Gestion des Risques et des Actifs : projets d'analyse financière, d'économétrie et de macroéconomie, formation et parcours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--bg:light-dark(#ffffff,#0b1a17);--ink:light-dark(#10201c,#e9f2ee);--mut:light-dark(#4b5e58,#a9bdb6);--line:light-dark(#d9e3df,#22382f);--card:light-dark(#f4f8f6,#11241f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{background:var(--g);color:#fff;padding:14px max(5vw,16px);position:sticky;top:0;z-index:5}
+nav .in{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;padding:10px 2px;color:var(--lime)}
+nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
+header{background:var(--g);color:#fff}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+header h1{font-size:clamp(38px,6vw,64px);color:#fff}
+header p{color:var(--lime);font-size:18px;max-width:34em;margin:18px 0 26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--coral);color:#1a0d0a;font-weight:600;text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px var(--lime);margin-left:10px}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+header svg{width:100%;height:auto;display:block}
+.figs{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;border-top:1px solid #ffffff33;padding-top:18px}
+.figs div{font-size:14px;color:var(--lime)}
+.figs strong{display:block;font:700 32px/1 "Inter Tight";color:#fff}
+.head{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;margin-bottom:24px}
+h2{font-size:clamp(30px,4vw,44px)}
+.note{font-size:14px;color:var(--mut);margin:8px 0 0}
+.note mark{background:var(--coral);color:#1a0d0a;padding:1px 7px;border-radius:4px;font-weight:600}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
+article{background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+article .pic{aspect-ratio:16/9;display:grid;place-items:center;font:700 clamp(26px,3vw,36px) "Inter Tight";color:#fff;position:relative}
+article .pic span{position:absolute;left:14px;top:12px;font:600 13px Inter;background:#00000040;padding:3px 10px;border-radius:999px}
+article .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+article h3{font-size:22px}
+article p{margin:0;color:var(--mut)}
+.meta{font-size:14px;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags i{font-style:normal;font-size:13px;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+article a.more{font-weight:600;color:light-dark(#00463c,#bfe6a0);text-decoration:none;padding:6px 0}
+article a.more:hover{text-decoration:underline}
+.files{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px;border-top:1px solid var(--line);margin-top:4px;padding-top:12px}
+.files a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;background:var(--g);color:#fff;font:600 14px Inter,sans-serif;text-decoration:none}
+.files a:hover{background:#0b6b5c}
+.files a small{font:600 11px Inter;background:#ffffff26;padding:2px 6px;border-radius:4px}
+.soon{font-size:14px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px}
+#about{background:light-dark(var(--lime),#17332b);color:light-dark(#10201c,#e9f2ee)}
+#about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px)}
+#about p{font-size:17px;margin:0 0 14px;max-width:40em}
+.steps{display:grid;gap:14px;margin-top:8px}
+.steps div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:14px;border-top:1px solid light-dark(#00463c33,#e6f5c833);padding-top:12px}
+.steps b{font-family:"Inter Tight";color:light-dark(var(--g),var(--lime))}
+#contact{background:var(--g);color:#fff}
+#contact .in{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+#contact p{color:var(--lime);margin:10px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.live{background:var(--coral);color:#1a0d0a;font:600 12px Inter;padding:2px 9px;border-radius:999px;margin-left:6px}
+#formation{border-top:1px solid var(--line)}
+.years{display:grid;gap:18px}
+.yr{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(14px,3vw,40px);background:var(--card);border-radius:14px;padding:22px 24px}
+.yr .when{font:700 24px/1.1 "Inter Tight";color:light-dark(var(--g),var(--lime))}
+.yr .school{font-size:14px;color:var(--mut);margin-top:6px}
+.yr h3{font-size:21px;margin-bottom:12px}
+.mat{display:flex;flex-wrap:wrap;gap:6px}
+.mat i{font-style:normal;font-size:14px;padding:4px 11px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.prof{margin-top:14px;padding:12px 14px;border-left:3px solid var(--coral);background:var(--bg);border-radius:0 8px 8px 0;font-size:15px}
+.prof b{font-family:"Inter Tight"}
+@media(max-width:760px){.yr{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--g);color:var(--lime);font-size:14px;padding:16px max(5vw,16px);border-top:1px solid #ffffff22}
+@media(max-width:760px){header .in,#about .in{grid-template-columns:minmax(0,1fr)}header svg{max-width:520px}.btn.ghost{margin-left:0;margin-top:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>Antoine Come</b><a href="#projets">Projets</a><a href="#formation">Formation</a><a href="#about">Parcours</a><a href="#contact">Contact</a></div></nav>
+
+<header class="band"><div class="in">
+  <div>
+    <h1>Antoine Come, les projets que j'ai menés</h1>
+    <p>Une vitrine de mes réalisations professionnelles : ce que j'ai construit, pour qui, et ce que ça a donné.</p>
+    <a class="btn" href="#projets">Voir les projets</a><a class="btn ghost" href="#contact">Me contacter</a>
+    <div class="figs" id="figs"></div>
+  </div>
+  <svg viewBox="0 0 560 420" role="img" aria-label="Illustration d'un bureau avec un écran, des dossiers de projets et une lampe">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d5c4f"/><stop offset="1" stop-color="#00463c"/></linearGradient>
+      <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6f5c8"/><stop offset="1" stop-color="#b9e39a"/></linearGradient>
+      <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c8" stop-opacity=".55"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></linearGradient>
+    </defs>
+    <rect x="20" y="10" width="520" height="330" rx="26" fill="url(#sky)"/>
+    <circle cx="470" cy="70" r="120" fill="#0f6a5a" opacity=".5"/>
+    <path d="M400 92 L360 300 L520 300 Z" fill="url(#lamp)"/>
+    <!-- desk -->
+    <rect x="0" y="300" width="560" height="26" rx="6" fill="#d9ecc0"/>
+    <rect x="0" y="322" width="560" height="10" fill="#9fc98a"/>
+    <rect x="40" y="326" width="18" height="94" fill="#0b3a32"/><rect x="502" y="326" width="18" height="94" fill="#0b3a32"/>
+    <ellipse cx="230" cy="304" rx="150" ry="8" fill="#00000030"/>
+    <!-- monitor -->
+    <rect x="96" y="88" width="270" height="176" rx="12" fill="#0b2f29"/>
+    <rect x="108" y="100" width="246" height="150" rx="6" fill="url(#scr)"/>
+    <rect x="124" y="116" width="96" height="10" rx="5" fill="#00463c"/>
+    <rect x="124" y="134" width="60" height="7" rx="3.5" fill="#00463c" opacity=".45"/>
+    <rect x="124" y="156" width="66" height="78" rx="6" fill="#ff6f59"/>
+    <rect x="198" y="156" width="66" height="78" rx="6" fill="#00463c"/>
+    <rect x="272" y="156" width="66" height="78" rx="6" fill="#2e8a74"/>
+    <rect x="132" y="216" width="40" height="6" rx="3" fill="#fff" opacity=".8"/>
+    <rect x="206" y="216" width="40" height="6" rx="3" fill="#fff" opacity=".8"/>
+    <rect x="280" y="216" width="40" height="6" rx="3" fill="#fff" opacity=".8"/>
+    <path d="M210 264 h42 l10 36 h-62 z" fill="#0b2f29"/>
+    <rect x="186" y="294" width="90" height="8" rx="4" fill="#062520"/>
+    <!-- folders -->
+    <g transform="translate(372 228)">
+      <path d="M0 18 h34 l8 -10 h52 v64 h-94 z" fill="#c74e3c"/>
+      <rect x="0" y="24" width="94" height="48" rx="3" fill="#ff6f59"/>
+      <path d="M8 6 h30 l6 -6 h46 v30 h-82 z" fill="#e6f5c8" transform="translate(0 2)"/>
+      <rect x="0" y="40" width="94" height="32" rx="3" fill="#ff8a77"/>
+      <rect x="12" y="52" width="40" height="6" rx="3" fill="#fff" opacity=".85"/>
+    </g>
+    <!-- lamp -->
+    <path d="M498 300 v-6 h-44 v6 z" fill="#062520"/>
+    <path d="M476 294 L470 180 L420 112" stroke="#e6f5c8" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M388 98 l38 -24 l20 34 z" fill="#ff6f59"/>
+    <path d="M388 98 l58 10 l-8 6 z" fill="#c74e3c"/>
+    <!-- mug and plant -->
+    <rect x="40" y="262" width="34" height="38" rx="5" fill="#e6f5c8"/>
+    <path d="M74 272 q16 0 16 12 q0 12 -16 12" stroke="#e6f5c8" stroke-width="5" fill="none"/>
+    <rect x="44" y="268" width="26" height="5" fill="#b9e39a"/>
+    <!-- notebook -->
+    <g transform="rotate(-6 120 300)"><rect x="300" y="282" width="74" height="16" rx="3" fill="#2e8a74"/><rect x="300" y="282" width="74" height="5" rx="2" fill="#3fa58b"/></g>
+  </svg>
+</div></header>
+
+<section class="band" id="projets"><div class="in">
+  <div class="head">
+    <div>
+      <h2>Projets</h2>
+      <p class="note">Travaux de master, du plus récent au plus ancien.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filtrer par catégorie"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band" id="formation"><div class="in">
+  <div class="head"><div><h2>Formation</h2><p class="note">Les matières suivies, année par année.</p></div></div>
+  <div class="years" id="years"></div>
+</div></section>
+
+<section class="band" id="about"><div class="in">
+  <div><h2>Parcours</h2></div>
+  <div>
+    <p>Étudiant en M2 Finance, Gestion des Risques et des Actifs à l'Université Paris-Saclay (Évry), après un M1 Finance à Aix-Marseille et un double diplôme en gestion de patrimoine avec la Hong Kong Metropolitan University. Je travaille sur l'analyse financière, l'économétrie des marchés et la modélisation en Python, R et Excel.</p>
+    <div class="steps" id="steps"></div>
+  </div>
+</div></section>
+
+<section class="band" id="contact"><div class="in">
+  <div><h2>Travaillons ensemble</h2><p>Retrouvez mon parcours sur LinkedIn et mon code sur GitHub.</p></div>
+  <div class="links">
+    <a class="btn" href="https://www.linkedin.com/in/antoine-come-14728a255" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/antoinecome" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+<footer><div class="in">© 2026 Antoine Come</div></footer>
+
+<script>
+{
+  // Pour ajouter un projet : copie un bloc { ... } et remplis-le. fichiers : [nom, chemin, type].
+  const projets = [
+    {titre:"Devises asiatiques : géopolitique ou Fed ?", annee:"2026", cat:"Macro & marchés", role:"Projet de macroéconomie · M2 GRA", encours:true, desc:"Le marché des changes paie-t-il une prime de risque géopolitique ? Étude d'événements minute par minute sur le dollar taïwanais, le yen, le yuan et le dollar de Hong Kong (385 697 minutes, 408 flashs géopolitiques, 8 réunions de la Fed). Résultat : les news géopolitiques sont déjà dans les prix, alors que les surprises de la Fed font bouger les devises jusqu'à 9 fois plus que d'habitude.", tags:["Python","LSEG Workspace","Étude d'événements","Surprises monétaires","Newey-West"], fichiers:[], couleur:"#00463c"},
+    {titre:"Note de broker Cameco", annee:"2026", cat:"Analyse financière", role:"En binôme · M2 Gestion de patrimoine", desc:"Note d'analyse complète sur Cameco, deuxième producteur mondial d'uranium : diagnostic stratégique (PESTEL, Porter, VRIO, SWOT), analyse extra-financière avec matrice de matérialité ESG, diagnostic financier (ROCE, DuPont, BFR, gearing) et valorisation par DCF et multiples de comparables.", tags:["Excel","DCF","Comparables","ESG","PowerPoint"], fichiers:[["La note de broker","fichiers/cameco-note-broker.pdf","PDF"],["Modèle de valorisation","fichiers/cameco-valorisation.xlsx","Excel"],["Diagnostic financier","fichiers/cameco-diagnostic-financier.xlsx","Excel"],["Présentation","fichiers/cameco-presentation.pdf","PDF"]], couleur:"#ff6f59"},
+    {titre:"Volatilité et corrélations d'ETF MSCI", annee:"2025", cat:"Économétrie", role:"Groupe de 3 · M1 Finance", desc:"Analyse dynamique des ETF MSCI World, France et Indonésie : statistiques des rendements, tests de stationnarité, modèles GARCH(1,1) et BEKK pour les variances et corrélations conditionnelles, VAR et causalité de Granger, puis recommandation d'allocation pour un investisseur PEA.", tags:["GARCH","BEKK","VAR","Granger","ADF"], fichiers:[["Le dossier","fichiers/etf-msci-series-temporelles.pdf","PDF"]], couleur:"#2e8a74"},
+    {titre:"PIB et niveau d'éducation dans l'UE", annee:"2024", cat:"Data", role:"Projet individuel · M1 Finance", desc:"Construction d'un panel Eurostat (pays de l'UE, par année) pour étudier le lien entre PIB et niveau d'éducation : nettoyage et fusion des données, statistiques descriptives, graphiques d'évolution et régressions, avec tableaux exportés en LaTeX.", tags:["R","Eurostat","Régressions","LaTeX"], fichiers:[["Le rapport","fichiers/pib-education-ue.pdf","PDF"]], couleur:"#0b6b5c"}
+  ];
+  const formation = [
+    {annee:"2026 – 2027", diplome:"M2 Finance, Gestion des Risques et des Actifs (GRA)", ecole:"Université Paris-Saclay, Évry", matieres:["Financial Risk Management","Financial econometrics (séries temporelles)","Gestion d'actifs (ateliers actions, obligations, alternatifs, allocation)","Statistics and Machine Learning in Python","Python","Macroéconomie (projet)"], profs:[["Thierry Roncalli","Financial Risk Management","responsable de la recherche quantitative chez Amundi et professeur à l'Université d'Évry, auteur du Handbook of Financial Risk Management (CRC Press, 2020), une référence du domaine."]]},
+    {annee:"2025 – 2026", diplome:"M2 Finance, Gestion de patrimoine · double diplôme", ecole:"Aix-Marseille Université / Hong Kong Metropolitan University", matieres:["Fiscalité nationale","Fiscalité internationale","Droit notarial et patrimonial","Immobilier","Sociétés civiles","Actifs financiers experts","Produits de diversification","Allocation et sélection de fonds","Analyse financière et extra-financière","Gestion éthique et responsable","Déontologie et réglementation","Investment and Portfolio Analysis (HKMU)","Financial Planning (HKMU)","Tax, Estates and Trust Planning (HKMU)","Digital Economy (HKMU)","Projet Fayat (HKMU)"], profs:[]},
+    {annee:"2024 – 2025", diplome:"M1 Finance", ecole:"Aix-Marseille Université · AMSE, co-fondé par Centrale Méditerranée", matieres:["Séries temporelles","Économétrie","Introduction à la programmation pour l'analyse de données","Mathématiques appliquées","Micro et macroéconomie","Marchés des capitaux","Banking & regulations","Corporate finance","Advanced corporate finance","Diagnostic financier","Évaluation d'entreprise","Gestion de portefeuille","Introduction aux dérivés","Finance durable","Excel avancé (VBA)","Fiscalité des entreprises","Introduction to wealth management","Risque et décisions","Politiques macroéconomiques","Initiation à la recherche"], profs:[]},
+    {annee:"2021 – 2024", diplome:"Licence Économie et Gestion, parcours Économie et Management des Firmes et des Organisations", ecole:"Aix-Marseille Université", matieres:["Micro et macroéconomie","Statistiques et probabilités","Comptabilité et contrôle de gestion","Monnaie, banque et finance","Finance d'entreprise","Fonctionnement des marchés financiers","Analyse quantitative des marchés","Organisation industrielle","Diagnostic stratégique","Droit des obligations"], profs:[]}
+  ];
+  const parcours = [
+    ["2026","M2 Finance, Gestion des Risques et des Actifs, Université Paris-Saclay (Évry)"],
+    ["2025","Stage chargé de marchés patrimoniaux, Société Générale, Nice (6 mois)"],
+    ["2025","M2 Gestion de patrimoine, double diplôme Aix-Marseille / HKMU (Hong Kong)"],
+    ["2024","M1 Finance, Aix-Marseille Université (AMSE)"],
+    ["2021","Licence Économie et Gestion, Aix-Marseille Université"],
+    ["2021–25","Assistant contrôleur de gestion, Fayat Monaco (chaque été)"]
+  ];
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const cats = ["Tous", ...new Set(projets.map(p => p.cat))];
+  const grid = document.getElementById("grid"), fil = document.getElementById("filters");
+  let cur = "Tous";
+
+  const draw = () => {
+    grid.innerHTML = projets.filter(p => cur === "Tous" || p.cat === cur).map(p => `
+      <article>
+        <div class="pic" style="background:${esc(p.couleur)}"><span>${esc(p.cat)}</span>${esc(p.titre.split(" ")[0])}</div>
+        <div class="body">
+          <div class="meta">${esc(p.annee)} · ${esc(p.role)}${p.encours ? '<span class="live">En cours</span>' : ''}</div>
+          <h3>${esc(p.titre)}</h3>
+          <p>${esc(p.desc)}</p>
+          <div class="tags">${p.tags.map(t => `<i>${esc(t)}</i>`).join("")}</div>
+          ${p.fichiers.length ? `<div class="files" aria-label="Voir le projet">${p.fichiers.map(([n, h, t]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(n)} <small>${esc(t)}</small></a>`).join("")}</div>` : (p.encours ? `<div class="soon">Documents disponibles à la fin du projet.</div>` : "")}
+        </div>
+      </article>`).join("");
+    fil.innerHTML = cats.map(c => `<button type="button" id="f-${esc(c).replace(/\s/g,"-")}" aria-pressed="${c === cur}">${esc(c)}</button>`).join("");
+  };
+  fil.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cur = b.textContent; draw(); });
+  draw();
+
+  const ans = projets.map(p => +p.annee);
+  document.getElementById("figs").innerHTML =
+    `<div><strong>${projets.length}</strong>projets</div><div><strong>${cats.length - 1}</strong>domaines</div><div><strong>${Math.min(...ans)}–${Math.max(...ans)}</strong>période</div>`;
+  document.getElementById("years").innerHTML = formation.map(f => `
+    <div class="yr">
+      <div><div class="when">${esc(f.annee)}</div><div class="school">${esc(f.ecole)}</div></div>
+      <div>
+        <h3>${esc(f.diplome)}</h3>
+        <div class="mat">${f.matieres.map(m => `<i>${esc(m)}</i>`).join("")}</div>
+        ${f.profs.map(([n, m, w]) => `<div class="prof"><b>${esc(n)}</b> (${esc(m)}) : ${esc(w)}</div>`).join("")}
+      </div>
+    </div>`).join("");
+  document.getElementById("steps").innerHTML = parcours.map(([a, t]) => `<div><b>${esc(a)}</b><span>${esc(t)}</span></div>`).join("");
+}
+</script>
+</body>
+</html>
